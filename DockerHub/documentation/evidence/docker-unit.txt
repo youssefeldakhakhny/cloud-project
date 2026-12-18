@@ -1,0 +1,19 @@
+test_blank_keyword (test_docker.DockerTests.test_blank_keyword) ... ok
+test_cancel (test_docker.DockerTests.test_cancel) ... ok
+test_custom_tag (test_docker.DockerTests.test_custom_tag) ... ok
+test_default_tag (test_docker.DockerTests.test_default_tag) ... ok
+test_empty_search (test_docker.DockerTests.test_empty_search) ... ok
+test_invalid_names_and_tags (test_docker.DockerTests.test_invalid_names_and_tags) ... ok
+test_local_partial_case (test_docker.DockerTests.test_local_partial_case) ... ok
+test_local_tag (test_docker.DockerTests.test_local_tag) ... ok
+test_no_cli (test_docker.DockerTests.test_no_cli) ... ok
+test_no_local_matches (test_docker.DockerTests.test_no_local_matches) ... ok
+test_offline (test_docker.DockerTests.test_offline) ... ok
+test_search (test_docker.DockerTests.test_search) ... ok
+test_search_option_rejected (test_docker.DockerTests.test_search_option_rejected) ... ok
+test_timeout (test_docker.DockerTests.test_timeout) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.019s
+
+OK

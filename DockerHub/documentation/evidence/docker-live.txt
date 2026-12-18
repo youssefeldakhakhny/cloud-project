@@ -1,0 +1,25 @@
+
+7 Local search | 8 Docker Hub | 9 Pull | 0 Exit
+Choice: Local repository or tag keyword: LOCAL IMAGE
+ubuntu:latest
+
+7 Local search | 8 Docker Hub | 9 Pull | 0 Exit
+Choice: Docker Hub keyword: REPOSITORY                             STARS  DESCRIPTION
+nginx                                  21448  Official build of Nginx.
+nginx/nginx-ingress                      124  NGINX and  NGINX Plus Ingress Controllers fo�
+nginx/nginx-prometheus-exporter           53  NGINX Prometheus Exporter for NGINX and NGIN�
+nginx/nginx-unprivileged                   5  Unprivileged NGINX images
+nginx/nginx-ingress-operator               5  NGINX Ingress Operator for NGINX and NGINX P�
+nginx/nginx-s3-gateway                     0  Authenticating and caching gateway based on �
+nginx/nginxaas-loadbalancer-kubernetes       1  
+bitnamicharts/nginx                        4  Bitnami Helm chart for NGINX Open Source
+ubuntu/nginx                             143  Nginx, a high-performance reverse proxy & we�
+kasmweb/nginx                              9  An Nginx image based off nginx:alpine and in�
+
+7 Local search | 8 Docker Hub | 9 Pull | 0 Exit
+Choice: Docker Hub repository (e.g. alpine): Tag [latest]: Pull alpine:latest? [y/N] Pulling alpine:latest ...
+Image available locally: alpine:latest
+
+7 Local search | 8 Docker Hub | 9 Pull | 0 Exit
+Choice: 
+alpine:latest deacde40308b
